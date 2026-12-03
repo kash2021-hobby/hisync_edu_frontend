@@ -1,0 +1,92 @@
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-weight: 600 800;
+  font-display: swap;
+  src: url('../../../design_handoff_hycin_realty_crm (1)/fonts/BricolageGrotesque-variable.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../../../design_handoff_hycin_realty_crm (1)/fonts/Manrope-variable.woff2') format('woff2');
+}
+
+:root {
+  --orange: #ff6a00;
+  --orange-deep: #e25500;
+  --ink: #121212;
+  --paper: #fbf8f2;
+  --white: #ffffff;
+  --ink-2: #4d4a45;
+  --muted: #6b6862;
+  --line: rgba(18, 18, 18, 0.1);
+  --error: #e11d48;
+  --r-input: 14px;
+  --r-lg: 32px;
+  --r-pill: 999px;
+  --sh-card: 0 6px 16px -10px rgba(40, 20, 0, 0.2);
+  --sh-primary: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 8px 24px -8px rgba(255, 106, 0, 0.6);
+  --f-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --f-body: 'Manrope', system-ui, sans-serif;
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--f-body);
+}
+button, input { font: inherit; }
+.shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.card {
+  width: min(420px, 100%);
+  background: var(--white);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-card);
+  padding: 32px;
+}
+.mark {
+  font-family: var(--f-display);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+.mark span { color: var(--orange); }
+.lede { color: var(--muted); margin: 0 0 24px; line-height: 1.5; }
+label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+input {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: var(--r-input);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+input:focus { outline: 2px solid var(--orange); border-color: transparent; }
+button {
+  width: 100%;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--orange);
+  color: white;
+  font-weight: 700;
+  padding: 14px 16px;
+  box-shadow: var(--sh-primary);
+  cursor: pointer;
+  transition: background 160ms var(--ease);
+}
+button:hover { background: var(--orange-deep); }
+button:disabled { opacity: 0.6; cursor: wait; }
+.error { color: var(--error); font-size: 14px; margin: 0 0 12px; }
+.session { margin-top: 20px; font-size: 14px; color: var(--ink-2); }
+.session code { font-size: 12px; }
